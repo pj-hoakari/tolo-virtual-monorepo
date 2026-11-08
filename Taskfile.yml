@@ -100,6 +100,7 @@ tasks:
             - clone:grid-canvas-poc
             - clone:yolo_person_finetuning_colab
             - clone:esp-edge-device
+            - clone:esp-edge-device-mock
 
     clone:hoakari-root:
         desc: Clone pj-hoakari/hoakari-root.
@@ -286,6 +287,12 @@ tasks:
         cmds:
             - task: _clone
               vars: { REPO: esp-edge-device }
+
+    clone:esp-edge-device-mock:
+        desc: Clone pj-hoakari/esp-edge-device-mock.
+        cmds:
+            - task: _clone
+              vars: { REPO: esp-edge-device-mock }
 
     _clone:
         internal: true
