@@ -99,6 +99,7 @@ tasks:
             - clone:tolo-communication-poc
             - clone:grid-canvas-poc
             - clone:yolo_person_finetuning_colab
+            - clone:yolo-crowdhuman-lead
             - clone:esp-edge-device
             - clone:esp-edge-device-mock
 
@@ -281,6 +282,12 @@ tasks:
         cmds:
             - task: _clone
               vars: { REPO: yolo_person_finetuning_colab }
+
+    clone:yolo-crowdhuman-lead:
+        desc: Clone pj-hoakari/yolo-crowdhuman-lead.
+        cmds:
+            - task: _clone
+              vars: { REPO: yolo-crowdhuman-lead }
 
     clone:esp-edge-device:
         desc: Clone pj-hoakari/esp-edge-device.
