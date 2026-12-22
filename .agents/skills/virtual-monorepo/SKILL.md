@@ -30,7 +30,7 @@ gh auth status
 | 知りたいこと・変えるもの | リポジトリ |
 |---|---|
 | 仕様、ADR、ドメイン用語 | `hoakari-root`（読み方は hoakari-root の `spec-lookup` スキル） |
-| 個々のサービスの実装 | `tolo-<サービス>`（service-gateway、tenant-management、graph-authoring、observation、operation、flow-control、edge-bridge、guest、realtime、idp） |
+| 個々のサービスの実装 | `tolo-<サービス>`（service-gateway、tenant-management、graph-authoring、observation、operation、flow-control、edge-bridge、guest、realtime、notification、idp） |
 | サービス同士をつないだ compose の結合環境 | `tolo` |
 | Kubernetes の manifest | `tolo-manifest` |
 | サービスが共有する Go のライブラリ・proto | `tolo-kernel-proto`、`internal-jwt-handling`、`protoc-gen-authz-go`、`jetstream-http-push`、`tolo-relation-stub`、`go-service-template` |
