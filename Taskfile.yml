@@ -66,6 +66,7 @@ tasks:
             - clone:tolo-edge-bridge
             - clone:tolo-guest
             - clone:tolo-realtime
+            - clone:tolo-notification
             - clone:tolo-idp
             - clone:tolo-relation-stub
             - clone:tolo-kernel-proto
@@ -174,6 +175,12 @@ tasks:
         cmds:
             - task: _clone
               vars: { REPO: tolo-realtime }
+
+    clone:tolo-notification:
+        desc: Clone pj-hoakari/tolo-notification.
+        cmds:
+            - task: _clone
+              vars: { REPO: tolo-notification }
 
     clone:tolo-idp:
         desc: Clone pj-hoakari/tolo-idp.
